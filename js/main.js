@@ -63,7 +63,7 @@ function renderCartItems() {
                 <span class="cart-item-name">${name}</span>
                 <span class="cart-item-qty">${qty}x</span>
             </div>
-            <button class="cart-item-remove" onclick="removeFromCart('${name.replace(/'/g, "\\'")}')" aria-label="Remover">
+            <button class="cart-item-remove" onclick='removeFromCart(${JSON.stringify(name)})' aria-label="Remover">
                 <i class="fa-solid fa-xmark"></i>
             </button>
         </div>
